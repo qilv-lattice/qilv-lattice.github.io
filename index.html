@@ -38,7 +38,9 @@
     <meta property="og:title" content="七律空间">
     <meta property="og:description" content="原创七言律诗作品集，传承古典诗词之美">
     <meta property="og:type" content="website">
-    <meta property="og:image" content="https://qilv-lattice.github.io/assets/background01.webp">
+    <meta property="og:url" content="https://qilvlattice.com/">
+    <meta property="og:image" content="https://qilvlattice.com/assets/background01.webp">
+    <link rel="canonical" href="https://qilvlattice.com/">
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -65,7 +67,7 @@
       "@type": "CollectionPage",
       "name": "七律空间",
       "description": "原创七言律诗作品集，传承古典诗词之美，探索当代情感表达。",
-      "url": "https://qilv-lattice.github.io/",
+      "url": "https://qilvlattice.com/",
       "author": {
         "@type": "Person",
         "name": "七律空间"
@@ -76,7 +78,7 @@
         "name": "七律空间",
         "logo": {
           "@type": "ImageObject",
-          "url": "https://qilv-lattice.github.io/assets/Seal1.webp"
+          "url": "https://qilvlattice.com/assets/Seal1.webp"
         }
       }
     }
@@ -601,7 +603,7 @@
             try { if (localStorage.getItem('qilv_admin')) return; } catch (e) { /* 静默降级 */ }
             var host = window.location.hostname;
             var token = '';
-            if (host.indexOf('pages.dev') !== -1) {
+            if (host.indexOf('pages.dev') !== -1 || host.indexOf('qilvlattice.com') !== -1) {
                 token = 'a57e3df1e80d42bb9314f924b3f9dcc3'; // CF Pages (qilv-lattice-github-io)
             } else if (host.indexOf('github.io') !== -1) {
                 token = '13846cd9f465497e8ec6ea5d7f251308'; // GitHub Pages

@@ -9,3 +9,5 @@ Allow: /
 
 User-agent: *
 Disallow: /
+
+Sitemap: https://qilvlattice.com/sitemap.xml
