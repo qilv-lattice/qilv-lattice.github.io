@@ -1,4 +1,4 @@
-const CACHE_NAME = 'qilv-space-v8';
+const CACHE_NAME = 'qilv-space-v9';
 const ASSETS = [
   '/',
   '/index.html',
@@ -35,6 +35,7 @@ self.addEventListener('fetch', event => {
   const isNetworkFirst =
     event.request.mode === 'navigate' ||
     url.pathname.endsWith('/data/poems.json') ||
+    url.pathname.endsWith('/data/config.json') ||
     url.pathname.endsWith('/index.html');
 
   if (isNetworkFirst) {
