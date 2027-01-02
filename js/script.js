@@ -60,7 +60,6 @@ const bgCatalog = {
         { title: '峰青雪白', index: 12 },
         { title: '蓝色冰湖', index: 14 },
         { title: '浪漫星空', index: 16 },
-        { title: '背景十八', index: 17 },
         { title: '雪栈图轴', index: 18 }
     ],
     micro: [
@@ -73,6 +72,7 @@ const bgCatalog = {
         { title: '荷花探戈', index: 11 },
         { title: '风吹蔷薇', index: 13 },
         { title: '中国航母', index: 15 },
+        { title: '骏马迎春', index: 17 },
         { title: '万寿长春', index: 19 }
     ]
 };

@@ -1,4 +1,4 @@
-const CACHE_NAME = 'qilv-space-v9';
+const CACHE_NAME = 'qilv-space-v10';
 const ASSETS = [
   '/',
   '/index.html',
